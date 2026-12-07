@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b86">
+  <meta name="description" content="Rotelya, votre planning de travail en rotation. Créez vos cycles, suivez vos heures et exportez votre calendrier, même hors connexion.">
+  <title>Rotelya — Mon planning, ma vie.</title>
+  <link rel="icon" href="assets/rotelya-icon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Aller au contenu</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Rotelya, accueil">
+      <img src="assets/rotelya-icon.png" alt="" width="44" height="44">
+      <span>Rotelya</span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#features" data-i18n="navFeatures">Fonctionnalités</a>
+      <a href="#screenshots" data-i18n="navScreens">Captures</a>
+      <a href="support.html" data-support-link data-i18n="navSupport">Assistance</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <button type="button" data-lang="ar" aria-pressed="false">العربية</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">Le travail en rotation, plus lisible</p>
+        <h1 data-i18n="heroTitle">Mon planning,<br>ma vie.</h1>
+        <p class="hero-lede" data-i18n="heroBody">Construisez votre cycle, visualisez vos postes et gardez vos horaires à portée de main. Sans compte. Même hors connexion.</p>
+        <div class="hero-actions">
+          <button class="store-button" type="button" disabled aria-disabled="true">
+            <span class="store-mark" aria-hidden="true">▶</span>
+            <span><small data-i18n="availableOn">Disponible prochainement</small><strong>Google Play</strong></span>
+          </button>
+          <button class="store-button store-button-light" type="button" disabled aria-disabled="true">
+            <span class="store-mark" aria-hidden="true">●</span>
+            <span><small data-i18n="availableOn">Disponible prochainement</small><strong>App Store</strong></span>
+          </button>
+        </div>
+        <p class="availability-note" data-i18n="notPublished">Les liens de téléchargement seront ajoutés après publication.</p>
+      </div>
+      <div class="hero-art">
+        <img class="hero-icon" src="assets/rotelya-3x8-icon.png" alt="Icône Rotelya : calendrier de travail avec postes de jour, d’après-midi et de nuit" data-i18n-alt="iconAlt">
+        <div class="hero-caption"><span class="dot dot-morning"></span><span class="dot dot-evening"></span><span class="dot dot-night"></span><span data-i18n="shiftCaption">Matin · Après-midi · Nuit · Repos</span></div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Points forts">
+      <div><strong data-i18n="trustLocal">Données sur votre appareil</strong><span data-i18n="trustLocalSub">Stockage local</span></div>
+      <div><strong data-i18n="trustFree">Gratuit</strong><span data-i18n="trustFreeSub">Publicités facultatives</span></div>
+      <div><strong data-i18n="trustNoAccount">Sans inscription</strong><span data-i18n="trustNoAccountSub">Aucun compte Rotelya</span></div>
+      <div><strong data-i18n="trustOffline">Hors connexion</strong><span data-i18n="trustOfflineSub">Les fonctions de planning restent disponibles</span></div>
+    </section>
+
+    <section id="features" class="section-wrap feature-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-i18n="featuresEyebrow">Pensé pour vos rotations</p>
+        <h2 data-i18n="featuresTitle">Votre rythme, vos règles.</h2>
+        <p data-i18n="featuresIntro">Rotelya vous aide à organiser un planning de travail personnalisé, sans imposer de cycle prédéfini.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card"><span class="feature-icon shift-yellow">☀</span><h3 data-i18n="fCyclesTitle">Cycles personnalisés</h3><p data-i18n="fCyclesBody">Composez un cycle de la longueur souhaitée, adapté à un rythme 2×8, 3×8, 5×8 ou à votre propre organisation.</p></article>
+        <article class="feature-card"><span class="feature-icon shift-blue">▦</span><h3 data-i18n="fCalendarTitle">Calendrier clair</h3><p data-i18n="fCalendarBody">Parcourez vos postes par mois, par semaine ou par année. Modifiez une journée ou plusieurs à la fois.</p></article>
+        <article class="feature-card"><span class="feature-icon shift-purple">◐</span><h3 data-i18n="fHoursTitle">Heures et statistiques</h3><p data-i18n="fHoursBody">Consultez les heures prévues et enregistrées, les pauses, les heures de nuit et de week-end, et vos bilans mensuels ou annuels.</p></article>
+        <article class="feature-card"><span class="feature-icon shift-green">↗</span><h3 data-i18n="fExportsTitle">Exports utiles</h3><p data-i18n="fExportsBody">Générez localement des documents PDF, Excel, CSV ou ICS et partagez-les avec les outils de votre appareil.</p></article>
+        <article class="feature-card"><span class="feature-icon shift-blue">◷</span><h3 data-i18n="fRemindersTitle">Rappels locaux</h3><p data-i18n="fRemindersBody">Activez des rappels de poste facultatifs. Leur livraison dépend des autorisations et des limites du système.</p></article>
+        <article class="feature-card"><span class="feature-icon shift-rest">⌂</span><h3 data-i18n="fPrivateTitle">Vos données restent locales</h3><p data-i18n="fPrivateBody">Plannings, notes et absences sont enregistrés sur l’appareil. Aucun compte Rotelya ni serveur de planning n’est nécessaire.</p></article>
+      </div>
+    </section>
+
+    <section id="screenshots" class="screenshots-section">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="screensEyebrow">Aperçu de l’application</p>
+          <h2 data-i18n="screensTitle">Un aperçu réel de Rotelya.</h2>
+          <p data-i18n="screensIntro">Ces captures proviennent de l’application exécutée sur émulateur Android. Le planning présenté est un exemple de test.</p>
+        </div>
+        <div class="screens-grid">
+          <figure class="screen-card"><img src="assets/calendar-monthly.png" alt="Capture réelle du calendrier mensuel Rotelya" data-i18n-alt="altCalendar"><figcaption data-i18n="screenCalendar">Calendrier mensuel</figcaption></figure>
+          <figure class="screen-card"><img src="assets/statistics-dark.png" alt="Capture réelle des statistiques Rotelya en thème sombre" data-i18n-alt="altStats"><figcaption data-i18n="screenStats">Statistiques · thème sombre</figcaption></figure>
+          <figure class="screen-card"><img src="assets/exports.png" alt="Capture réelle des options d’export Rotelya" data-i18n-alt="altExports"><figcaption data-i18n="screenExports">Exports locaux</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="privacy-banner section-wrap">
+      <div>
+        <p class="eyebrow" data-i18n="privacyEyebrow">Simple et transparent</p>
+        <h2 data-i18n="privacyTitle">Votre planning n’est pas notre produit.</h2>
+        <p data-i18n="privacyBody">Les données de planning sont stockées localement. Les publicités facultatives peuvent impliquer un traitement technique par Google et ses partenaires; elles ne reçoivent pas vos horaires ni vos notes.</p>
+      </div>
+      <a class="text-link" href="privacy-fr.html" data-i18n="privacyLink">Lire la politique de confidentialité →</a>
+    </section>
+
+    <section class="closing section-wrap">
+      <img src="assets/rotelya-icon.png" alt="" width="72" height="72">
+      <h2 data-i18n="closingTitle">Votre planning, à votre façon.</h2>
+      <p data-i18n="closingBody">Rotelya est gratuite, sans inscription et conçue pour vous accompagner hors connexion.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><img src="assets/rotelya-icon.png" alt="" width="36" height="36"><span>Rotelya</span></div>
+    <nav aria-label="Liens légaux">
+      <a href="privacy-fr.html">Français</a><a href="privacy-en.html">English</a><a href="privacy-ar.html" lang="ar">العربية</a>
+      <a href="support.html" data-support-link data-i18n="navSupport">Assistance</a>
+    </nav>
+    <p>© <span id="year"></span> Rotelya · <span data-i18n="publisher">Édité individuellement par Kamel Saadane, France</span></p>
+    <p class="no-tracking" data-i18n="noTracking">Ce site n’intègre ni outil d’analyse ni traceur publicitaire.</p>
+  </footer>
+</body>
+</html>
